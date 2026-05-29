@@ -2,7 +2,7 @@
 # Client Management & Pipefy Integration - Backend API 
 
 🇧🇷 Versão em português:
-[README.pt-BR.md](./README.pt-BR.md)
+[README.pt-BR.md](README.pt-BR.md)
 
 Backend API developed for customer management, webhook processing, and simulated integration with Pipefy's GraphQL API using a layered architecture, FastAPI, and SQLAlchemy.
 
